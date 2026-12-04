@@ -1,5 +1,5 @@
 {
-    "version": "1.5.8",
+    "version": "1.5.9",
     "description": "A fast, lightweight raster image editor for Windows. Features layers, blend modes, GPU-accelerated filters, gradients, mesh warp, brushes, selection tools, adjustments, animated GIF/APNG support, and a built-in Rhai scripting engine. Single portable executable, no install required.",
     "homepage": "https://github.com/kylejckson/PaintFE",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kylejckson/PaintFE/releases/download/v1.5.8/PaintFE.exe",
-            "hash": "b14b7413fb8d64e38163132a176bbbaf9eafd7cc22233aa630be5ecf8807982e"
+            "url": "https://github.com/kylejckson/PaintFE/releases/download/v1.5.9/PaintFE.exe",
+            "hash": "d8af328a58b317d10ea0662898c84c1325fac1e1f97ed4aff6b6b50ac2f602a7"
         }
     },
     "shortcuts": [
